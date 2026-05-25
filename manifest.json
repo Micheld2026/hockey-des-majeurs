@@ -1,0 +1,41 @@
+{
+  "name": "Hockey des Majeurs",
+  "short_name": "HDM",
+  "description": "Gérez votre ligue de hockey — présences, équipes, stats",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060608",
+  "theme_color": "#c8a84b",
+  "orientation": "portrait-primary",
+  "categories": [
+    "sports",
+    "productivity"
+  ],
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Ice%20hockey/3D/ice_hockey_3d.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Ice%20hockey/3D/ice_hockey_3d.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Confirmer présence",
+      "short_name": "Présence",
+      "url": "/?confirm=1",
+      "description": "Confirmer ma présence pour la prochaine partie"
+    },
+    {
+      "name": "Voir les équipes",
+      "short_name": "Équipes",
+      "url": "/?page=presences",
+      "description": "Voir les équipes de la prochaine partie"
+    }
+  ]
+}
